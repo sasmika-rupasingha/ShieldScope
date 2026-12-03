@@ -1,0 +1,54 @@
+/* ShieldScope: olive on slate, mid-tone. Same variable names as the shared UI kit. */
+
+:root {
+  --paper: #e9ece4;
+  --paper-2: #dde2d6;
+  --accent: #56701a;
+  --accent-deep: #3e5212;
+  --accent-wash: #e1e9cc;
+  --ink: #232a27;
+  --ink-muted: #6c756f;
+  --ink-soft: #46504b;
+  --warm: #e0763a;
+  --warm-ink: #a24a19;
+  --warm-wash: #f7e2d4;
+  --white: #f8f9f5;
+  --line: #d3d9cc;
+  --line-strong: #bcc4b5;
+  --serif: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --fs-root: 14px;
+  --s1: .25rem;
+  --s2: .5rem;
+  --s3: .75rem;
+  --s4: 1rem;
+  --s5: 1.5rem;
+  --s6: 2rem;
+  --s7: 3rem;
+  --s8: 4.5rem;
+  --r-sm: 6px;
+  --r: 10px;
+  --r-lg: 14px;
+  --shadow: 0 1px 0 #232a270a, 0 12px 28px -20px #232a274d;
+  --shadow-lift: 0 20px 44px -24px #232a2773;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --sidebar: 0px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1f2523;
+    --paper-2: #272e2b;
+    --accent: #9cc04a;
+    --accent-deep: #c3dc8a;
+    --accent-wash: #2f3a20;
+    --ink: #e8ece4;
+    --ink-muted: #96a098;
+    --ink-soft: #c2cac3;
+    --warm-ink: #f0a172;
+    --warm-wash: #3d2a1f;
+    --white: #2a312e;
+    --line: #36403b;
+    --line-strong: #46514b;
+  }
+}
